@@ -2,7 +2,7 @@
 
 | 英語 | 日本語 | 理由・備考 |
 |:-----------|:------------|:------------|
-| iteration | iteration | 「繰り返し」と訳すとfor文での繰り返しと混同したり、何の繰り返しか分かりにくい場合があるため、MCMCのiterationであることを強調するために「iteration」とする |
+| iteration | iteration | 「繰り返し」と訳すとfor文での繰り返しと混同したり、何の繰り返しか分かりにくい場合があるため。MCMCのiterationであることを強調するため。 |
 | 確率分布からの「draw」 |  抽出する | |
 | identifiability | 識別可能性 | |
 | weakly informative priors | 弱情報事前分布 | |
