@@ -6,5 +6,6 @@
 | 確率分布からの「draw」 |  抽出する | |
 | identifiability | 識別可能性 | |
 | weakly informative priors | 弱情報事前分布 | |
-| predictor | 説明変数 | (議論中)「予測子」が日本で浸透していないと思われるため |
+| predictor | 予測変数 | 「予測子」があまり日本で浸透していないと思われるため。とりいそぎ。 |
+| linear predictor | 線形予測子 | すでに訳語があるため |
 | categorical distribution | カテゴリカル分布 or カテゴリー分布 | (議論中) |
