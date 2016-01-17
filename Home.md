@@ -9,3 +9,4 @@
 | predictor | 予測変数 | 「予測子」があまり日本で浸透していないと思われるため。とりいそぎ。 |
 | linear predictor | 線形予測子 | すでに訳語があるため |
 | categorical distribution | カテゴリカル分布 | とりいそぎ |
+| missing data | 欠測データ |  |
