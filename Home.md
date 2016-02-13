@@ -10,3 +10,4 @@
 | linear predictor | 線形予測子 | すでに訳語があるため |
 | categorical distribution | カテゴリカル分布 | とりいそぎ |
 | missing data | 欠測データ |  |
+| parameterization, reparameterization | パラメータ化, 再パラメータ化 | |
