@@ -7,8 +7,10 @@
 | identifiability | 識別可能性 | |
 | weakly informative priors | 弱情報事前分布 | |
 | predictor | 予測変数 | 「予測子」があまり日本で浸透していないと思われるため。とりいそぎ。 |
+| outcomes | 結果変数 | |
 | linear predictor | 線形予測子 | すでに訳語があるため |
 | categorical distribution | カテゴリカル分布 | とりいそぎ |
 | missing data | 欠測データ |  |
 | parameterization, reparameterization | パラメータ化, 再パラメータ化 | |
 | shrink/shrinkage | 縮小する/縮小 | |
+| vectorの要素数 | 「大きさ」ではなく「長さ」と訳す | 曖昧さがより少ないので |
