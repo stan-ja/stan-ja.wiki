@@ -11,3 +11,4 @@
 | categorical distribution | カテゴリカル分布 | とりいそぎ |
 | missing data | 欠測データ |  |
 | parameterization, reparameterization | パラメータ化, 再パラメータ化 | |
+| shrink/shrinkage | 縮小する/縮小 | |
