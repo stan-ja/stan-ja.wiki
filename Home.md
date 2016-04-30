@@ -16,3 +16,4 @@
 | vectorの要素数 | 「大きさ」ではなく「長さ」と訳す | 曖昧さがより少ないので |
 | array, vector, matrix, row vector | データ型と紐づきそうな場合は「配列」と訳さないで`array`, `vector`などとする。| |
 | sampling statement | サンプリング文 | |
+| ragged | 不揃いな | |
