@@ -18,3 +18,4 @@
 | sampling statement | サンプリング文 | |
 | ragged | 不ぞろいな | |
 | scale | スケール | |
+| label switching | ラベルスイッチング | |
